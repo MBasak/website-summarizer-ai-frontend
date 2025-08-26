@@ -1,0 +1,17 @@
+<div class="url-box">
+  <h2>Summarize a Website</h2>
+
+  <input [(ngModel)]="url" placeholder="https://example.com" class="input" />
+
+  <button (click)="submitUrl()" >Summarize</button>
+
+  <!-- Results Section -->
+  <div class="results">
+    <h3>Results</h3>
+
+   
+   
+    <!-- ✅ full accumulated text -->
+    <pre>{{ summary }}</pre>
+  </div>
+</div>
